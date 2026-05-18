@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "592643251317",
+    "project_id": "yaluan",
+    "storage_bucket": "yaluan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:592643251317:android:a24682f6ad1d9fecd76c3c",
+        "android_client_info": {
+          "package_name": "com.example.btth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_yU4lGSE0rbhSMFRvZLf2i7NkUpBGrwo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:592643251317:android:79343bdd8017b92ad76c3c",
+        "android_client_info": {
+          "package_name": "com.example.btth2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_yU4lGSE0rbhSMFRvZLf2i7NkUpBGrwo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:592643251317:android:c0afc9b15fa8c66dd76c3c",
+        "android_client_info": {
+          "package_name": "com.example.btth_web"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_yU4lGSE0rbhSMFRvZLf2i7NkUpBGrwo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
